@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-11-24 19:57:00
+# UPDATED: 2026-11-30 23:00:39
 # DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 94
+# DOMAIN-SUFFIX: 97
 # IP-CIDR: 2
-# TOTAL: 127
+# TOTAL: 130
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.225.11.173/32,no-resolve
@@ -61,6 +61,7 @@ payload:
   - DOMAIN-SUFFIX,abyssplayer.com
   - DOMAIN-SUFFIX,aiheiliao1.com
   - DOMAIN-SUFFIX,allclassic.porn
+  - DOMAIN-SUFFIX,api.tx02.top
   - DOMAIN-SUFFIX,avgc9.store
   - DOMAIN-SUFFIX,avtik.com
   - DOMAIN-SUFFIX,bad.news
@@ -122,9 +123,11 @@ payload:
   - DOMAIN-SUFFIX,thisav.my
   - DOMAIN-SUFFIX,tktjpm.cn
   - DOMAIN-SUFFIX,tmdb.org
+  - DOMAIN-SUFFIX,tx01.eu.cc
   - DOMAIN-SUFFIX,vcwinford.cc
   - DOMAIN-SUFFIX,vintagepornfun.com
   - DOMAIN-SUFFIX,wirqed.cn
+  - DOMAIN-SUFFIX,www.jjdd666.cc
   - DOMAIN-SUFFIX,x99dh.cc
   - DOMAIN-SUFFIX,x99dh.lat
   - DOMAIN-SUFFIX,x99dh.net
