@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-12 18:10:22
+# UPDATED: 2026-12-13 13:32:01
 # DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 97
+# DOMAIN-SUFFIX: 98
 # IP-CIDR: 2
-# TOTAL: 130
+# TOTAL: 131
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.225.11.173/32,no-resolve
@@ -72,6 +72,7 @@ payload:
   - DOMAIN-SUFFIX,cdn2020.com
   - DOMAIN-SUFFIX,cgw666.com
   - DOMAIN-SUFFIX,cloudatacdn.com
+  - DOMAIN-SUFFIX,cloudflareinsights.com
   - DOMAIN-SUFFIX,d000d.com
   - DOMAIN-SUFFIX,d2ln4qgmi83wfi.cloudfront.net
   - DOMAIN-SUFFIX,d2qyuoh1tjbp7d.cloudfront.net

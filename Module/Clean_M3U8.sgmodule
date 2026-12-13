@@ -582,7 +582,7 @@ DOMAIN-SUFFIX,lsbbf2.com,DIRECT
 DOMAIN-SUFFIX,sbzytpimg5.com,DIRECT
 
 # 平台必要基础静态资源与公共 CDN
-DOMAIN-SUFFIX,cloudflareinsights.com,DIRECT
+DOMAIN-SUFFIX,cloudflareinsights.com,PROXY
 
 
 # --- MissAV 核心流媒体与主站代理部分 ---

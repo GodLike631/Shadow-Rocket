@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_direct
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-12 18:10:22
+# UPDATED: 2026-12-13 13:32:01
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 352
+# DOMAIN-SUFFIX: 351
 # IP-CIDR: 3
-# TOTAL: 395
+# TOTAL: 394
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.224.215.2/32,no-resolve
@@ -127,7 +127,6 @@ payload:
   - DOMAIN-SUFFIX,ckzy3.com
   - DOMAIN-SUFFIX,ckzyc.vip
   - DOMAIN-SUFFIX,ckzyjpg.vip
-  - DOMAIN-SUFFIX,cloudflareinsights.com
   - DOMAIN-SUFFIX,cloudfront.net
   - DOMAIN-SUFFIX,cloudworki.com
   - DOMAIN-SUFFIX,cluuid.cn
