@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_direct
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-13 13:32:01
+# UPDATED: 2026-12-18 16:42:22
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 351
+# DOMAIN-SUFFIX: 352
 # IP-CIDR: 3
-# TOTAL: 394
+# TOTAL: 395
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.224.215.2/32,no-resolve
@@ -70,6 +70,7 @@ payload:
   - DOMAIN-SUFFIX,1zk8.com
   - DOMAIN-SUFFIX,360.cn
   - DOMAIN-SUFFIX,3h270g1kkjnr.xyz
+  - DOMAIN-SUFFIX,4k-av.com
   - DOMAIN-SUFFIX,54kk.net
   - DOMAIN-SUFFIX,5idytkrilig6.xyz
   - DOMAIN-SUFFIX,5kan.net

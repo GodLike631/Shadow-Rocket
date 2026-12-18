@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-13 13:32:01
+# UPDATED: 2026-12-18 16:42:22
 # DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 98
+# DOMAIN-SUFFIX: 97
 # IP-CIDR: 2
-# TOTAL: 131
+# TOTAL: 130
 
 # --- IP-CIDR ---
 IP-CIDR,23.225.11.173/32,no-resolve
@@ -48,7 +48,6 @@ DOMAIN-KEYWORD,workarea
 
 # --- DOMAIN-SUFFIX ---
 DOMAIN-SUFFIX,1024cg.com
-DOMAIN-SUFFIX,4k-av.com
 DOMAIN-SUFFIX,51cg1.com
 DOMAIN-SUFFIX,57cg4.com
 DOMAIN-SUFFIX,57duanju.org
