@@ -3,10 +3,10 @@
   "name": "hudieyingshi_proxy",
   "author": "@tvshare23",
   "repo": "https://t.me/tvshare23",
-  "updated": "2026-12-18 16:42:22",
-  "domain_suffix_count": 97,
+  "updated": "2026-12-21 21:40",
+  "domain_suffix_count": 98,
   "ip_cidr_count": 2,
-  "total": 130,
+  "total": 132,
   "rules": [
     {
       "ip_cidr": [
@@ -14,6 +14,7 @@
       ],
       "domain": [
         "1024chigua.yishengheqiu7679.workers.dev", "718haibao.peiqi192192.workers.dev",
+        "asmrmoon-novel.yishengheqiu7679.workers.dev",
         "chigua-img-proxy.yishengheqiu7679.workers.dev",
         "hj-stream-proxy.yishengheqiu7679.workers.dev",
         "huangguo-parser.yishengheqiu7679.workers.dev", "img.lvv2.com", "pbs.twimg.com",
@@ -27,9 +28,9 @@
       "domain_suffix": [
         "1024cg.com", "51cg1.com", "57cg4.com", "57duanju.org", "718yule.com", "91cg1.com",
         "91porn.com", "91porna.com", "97img.com", "98cdn.vip", "abyssplayer.com", "aiheiliao1.com",
-        "allclassic.porn", "api.tx02.top", "avgc9.store", "avtik.com", "bad.news", "blw66.com",
-        "btc620.com", "bysewihe.com", "cctv05.com", "cdn2020.com", "cgw666.com", "cloudatacdn.com",
-        "cloudflareinsights.com", "d000d.com", "d2ln4qgmi83wfi.cloudfront.net",
+        "allclassic.porn", "api.tx02.top", "asmrmoon.com", "avgc9.store", "avtik.com", "bad.news",
+        "blw66.com", "btc620.com", "bysewihe.com", "cctv05.com", "cdn2020.com", "cgw666.com",
+        "cloudatacdn.com", "cloudflareinsights.com", "d000d.com", "d2ln4qgmi83wfi.cloudfront.net",
         "d2qyuoh1tjbp7d.cloudfront.net", "daqbqrri.cc", "doppiocdn.com", "doppiocdn.net",
         "doppiocdn.org", "dychigua.com", "eisees.com", "eporner.com", "freepornvideos.xxx",
         "go.mavrtracktor.com", "growcdnssedge.com", "haijiaolove.xyz", "haijiaoluv.top",

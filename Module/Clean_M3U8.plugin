@@ -768,6 +768,9 @@ DOMAIN,video.twimg.com,PROXY
 DOMAIN-SUFFIX,xiangjiaoai.ai,PROXY
 DOMAIN-SUFFIX,xiangjiao01.com,PROXY
 DOMAIN-SUFFIX,91porna.com,PROXY
+# ASMR月亮：主站接口/封面/播放 + 小说中继 Worker
+DOMAIN-SUFFIX,asmrmoon.com,PROXY
+DOMAIN,asmrmoon-novel.yishengheqiu7679.workers.dev,PROXY
 
 [Script]
 #通用M3U8广告清洗

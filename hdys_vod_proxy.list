@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-18 16:42:22
+# UPDATED: 2026-12-21 21:40
 # DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 97
+# DOMAIN-SUFFIX: 98
 # IP-CIDR: 2
-# TOTAL: 130
+# TOTAL: 132
 
 # --- IP-CIDR ---
 IP-CIDR,23.225.11.173/32,no-resolve
@@ -14,6 +14,7 @@ IP-CIDR,104.233.148.69/32,no-resolve
 # --- DOMAIN ---
 DOMAIN,1024chigua.yishengheqiu7679.workers.dev
 DOMAIN,718haibao.peiqi192192.workers.dev
+DOMAIN,asmrmoon-novel.yishengheqiu7679.workers.dev
 DOMAIN,chigua-img-proxy.yishengheqiu7679.workers.dev
 DOMAIN,hj-stream-proxy.yishengheqiu7679.workers.dev
 DOMAIN,huangguo-parser.yishengheqiu7679.workers.dev
@@ -61,6 +62,7 @@ DOMAIN-SUFFIX,abyssplayer.com
 DOMAIN-SUFFIX,aiheiliao1.com
 DOMAIN-SUFFIX,allclassic.porn
 DOMAIN-SUFFIX,api.tx02.top
+DOMAIN-SUFFIX,asmrmoon.com
 DOMAIN-SUFFIX,avgc9.store
 DOMAIN-SUFFIX,avtik.com
 DOMAIN-SUFFIX,bad.news
