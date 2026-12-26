@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_direct
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-26 10:05
+# UPDATED: 2026-12-26 17:31
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 355
+# DOMAIN-SUFFIX: 361
 # IP-CIDR: 3
-# TOTAL: 398
+# TOTAL: 405
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.224.215.2/32,no-resolve
@@ -16,6 +16,7 @@ payload:
   - DOMAIN,cdnjs.cloudflare.com
   - DOMAIN,d32bg2g0w9aqg4.cloudfront.net
   - DOMAIN,dfdf.tjacq.com
+  - DOMAIN,gimg0.baidu.com
   - DOMAIN,pic.hdhwqx.cn
 
   # --- DOMAIN-KEYWORD (关键词兜底) ---
@@ -98,6 +99,9 @@ payload:
   - DOMAIN-SUFFIX,app-1.xx16x.shop
   - DOMAIN-SUFFIX,backinit.al.ndsgnw.com
   - DOMAIN-SUFFIX,backinit.ylapi2027.com
+  - DOMAIN-SUFFIX,baipiaozhe.ai
+  - DOMAIN-SUFFIX,baipiaozhe.com
+  - DOMAIN-SUFFIX,baipiaozhe6.com
   - DOMAIN-SUFFIX,baisiweiting.com
   - DOMAIN-SUFFIX,balecao.com
   - DOMAIN-SUFFIX,bbffsl2025.com
@@ -110,6 +114,8 @@ payload:
   - DOMAIN-SUFFIX,bfvp26.com
   - DOMAIN-SUFFIX,bfzycdn.com
   - DOMAIN-SUFFIX,biglist03.xyz
+  - DOMAIN-SUFFIX,bpz7.app
+  - DOMAIN-SUFFIX,bpz7.com
   - DOMAIN-SUFFIX,bpzy1.com
   - DOMAIN-SUFFIX,bwcgee.cn
   - DOMAIN-SUFFIX,cableav.tv
@@ -335,6 +341,7 @@ payload:
   - DOMAIN-SUFFIX,slv525627.com
   - DOMAIN-SUFFIX,snscache.com
   - DOMAIN-SUFFIX,souavzyw.vip
+  - DOMAIN-SUFFIX,souju.ai
   - DOMAIN-SUFFIX,sryndbsfvd.com
   - DOMAIN-SUFFIX,ssnnav.cyou
   - DOMAIN-SUFFIX,subokk.com
