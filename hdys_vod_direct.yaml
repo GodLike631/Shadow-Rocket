@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_direct
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-26 17:31
+# UPDATED: 2026-12-27 19:54
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 361
+# DOMAIN-SUFFIX: 367
 # IP-CIDR: 3
-# TOTAL: 405
+# TOTAL: 412
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.224.215.2/32,no-resolve
@@ -17,6 +17,7 @@ payload:
   - DOMAIN,d32bg2g0w9aqg4.cloudfront.net
   - DOMAIN,dfdf.tjacq.com
   - DOMAIN,gimg0.baidu.com
+  - DOMAIN,m338.xn--d9u11dw2l41at78afwi.xn--fiqs8s
   - DOMAIN,pic.hdhwqx.cn
 
   # --- DOMAIN-KEYWORD (关键词兜底) ---
@@ -77,6 +78,7 @@ payload:
   - DOMAIN-SUFFIX,5kan.net
   - DOMAIN-SUFFIX,67c6c7a.com
   - DOMAIN-SUFFIX,6rl8a5qg0y7m.xyz
+  - DOMAIN-SUFFIX,6s8j71t.com
   - DOMAIN-SUFFIX,7132p.cc
   - DOMAIN-SUFFIX,71352.men
   - DOMAIN-SUFFIX,7kan.net
@@ -86,6 +88,7 @@ payload:
   - DOMAIN-SUFFIX,98765428.xyz
   - DOMAIN-SUFFIX,98jpg.vip
   - DOMAIN-SUFFIX,98jpg1.vip
+  - DOMAIN-SUFFIX,9nfzewy.com
   - DOMAIN-SUFFIX,a6.yachts
   - DOMAIN-SUFFIX,aai.123sp8.motorcycles
   - DOMAIN-SUFFIX,agnuprlu6fhz.xyz
@@ -236,6 +239,7 @@ payload:
   - DOMAIN-SUFFIX,jpxjpg11.top
   - DOMAIN-SUFFIX,jpxm3u8.com
   - DOMAIN-SUFFIX,juquanquanapp.com
+  - DOMAIN-SUFFIX,jw6ib4s.com
   - DOMAIN-SUFFIX,k5p0vw2fgfvc.xyz
   - DOMAIN-SUFFIX,ki.dadi260522.top
   - DOMAIN-SUFFIX,kpw2026.com
@@ -288,6 +292,7 @@ payload:
   - DOMAIN-SUFFIX,mr5qvcc0k438.xyz
   - DOMAIN-SUFFIX,msn17.com
   - DOMAIN-SUFFIX,mtzy2.com
+  - DOMAIN-SUFFIX,mujkhje.com
   - DOMAIN-SUFFIX,my1ffbvkv8mjf6q9.top
   - DOMAIN-SUFFIX,myacetweay.buzz
   - DOMAIN-SUFFIX,mysqldata3202s4l.com
@@ -395,12 +400,14 @@ payload:
   - DOMAIN-SUFFIX,xbpic261012.top
   - DOMAIN-SUFFIX,xbv2026.com
   - DOMAIN-SUFFIX,xbv2608.com
+  - DOMAIN-SUFFIX,xdm4rnz.com
   - DOMAIN-SUFFIX,xhamster1.art
   - DOMAIN-SUFFIX,xhamster1.pw
   - DOMAIN-SUFFIX,xluuss.com
   - DOMAIN-SUFFIX,xmcdn.com
   - DOMAIN-SUFFIX,xn--69-6tia3cb.net
   - DOMAIN-SUFFIX,xsmzy2.com
+  - DOMAIN-SUFFIX,xvuoq7a.com
   - DOMAIN-SUFFIX,xx9.com
   - DOMAIN-SUFFIX,xx9.tv
   - DOMAIN-SUFFIX,y7hvaad8g.xyz

@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-26 17:31
+# UPDATED: 2026-12-27 19:54
 # DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 106
+# DOMAIN-SUFFIX: 113
 # IP-CIDR: 2
-# TOTAL: 140
+# TOTAL: 149
 
 # --- IP-CIDR ---
 IP-CIDR,23.225.11.173/32,no-resolve
@@ -14,11 +14,13 @@ IP-CIDR,104.233.148.69/32,no-resolve
 # --- DOMAIN ---
 DOMAIN,1024chigua.yishengheqiu7679.workers.dev
 DOMAIN,718haibao.peiqi192192.workers.dev
+DOMAIN,apissss.xn--d9u11dw2l41at78afwi.xn--fiqs8s
 DOMAIN,asmrmoon-novel.yishengheqiu7679.workers.dev
 DOMAIN,chigua-img-proxy.yishengheqiu7679.workers.dev
 DOMAIN,hj-stream-proxy.yishengheqiu7679.workers.dev
 DOMAIN,huangguo-parser.yishengheqiu7679.workers.dev
 DOMAIN,img.lvv2.com
+DOMAIN,nvg-img-proxy.yishengheqiu7679.workers.dev
 DOMAIN,pbs.twimg.com
 DOMAIN,strip.5568999.cc.cd
 DOMAIN,v2.cdn199.com
@@ -49,6 +51,7 @@ DOMAIN-KEYWORD,workarea
 
 # --- DOMAIN-SUFFIX ---
 DOMAIN-SUFFIX,1024cg.com
+DOMAIN-SUFFIX,4swzley.com
 DOMAIN-SUFFIX,51cg1.com
 DOMAIN-SUFFIX,57cg4.com
 DOMAIN-SUFFIX,57duanju.org
@@ -79,6 +82,7 @@ DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,d000d.com
 DOMAIN-SUFFIX,d2ln4qgmi83wfi.cloudfront.net
 DOMAIN-SUFFIX,d2qyuoh1tjbp7d.cloudfront.net
+DOMAIN-SUFFIX,d9orrn5.com
 DOMAIN-SUFFIX,daqbqrri.cc
 DOMAIN-SUFFIX,doppiocdn.com
 DOMAIN-SUFFIX,doppiocdn.net
@@ -87,6 +91,7 @@ DOMAIN-SUFFIX,dychigua.com
 DOMAIN-SUFFIX,eisees.com
 DOMAIN-SUFFIX,elovlklk.cn
 DOMAIN-SUFFIX,eporner.com
+DOMAIN-SUFFIX,ez2isk1.com
 DOMAIN-SUFFIX,freepornvideos.xxx
 DOMAIN-SUFFIX,go.mavrtracktor.com
 DOMAIN-SUFFIX,growcdnssedge.com
@@ -109,6 +114,7 @@ DOMAIN-SUFFIX,kanliao19.one
 DOMAIN-SUFFIX,moguds.cc
 DOMAIN-SUFFIX,mydaddy.cc
 DOMAIN-SUFFIX,nfekbhny.cn
+DOMAIN-SUFFIX,nvg221u.com
 DOMAIN-SUFFIX,onejapanese.com
 DOMAIN-SUFFIX,pektino.com
 DOMAIN-SUFFIX,phncdn.com
@@ -117,6 +123,7 @@ DOMAIN-SUFFIX,playmogo.com
 DOMAIN-SUFFIX,pornhub.com
 DOMAIN-SUFFIX,porntube.cool
 DOMAIN-SUFFIX,postimg.cc
+DOMAIN-SUFFIX,pt2nitg.com
 DOMAIN-SUFFIX,qfjifaho.cn
 DOMAIN-SUFFIX,rdtcdn.com
 DOMAIN-SUFFIX,redtube.com
@@ -136,6 +143,7 @@ DOMAIN-SUFFIX,tx01.eu.cc
 DOMAIN-SUFFIX,vcwinford.cc
 DOMAIN-SUFFIX,vintagepornfun.com
 DOMAIN-SUFFIX,wirqed.cn
+DOMAIN-SUFFIX,wntyvja.com
 DOMAIN-SUFFIX,www.jjdd666.cc
 DOMAIN-SUFFIX,x99dh.cc
 DOMAIN-SUFFIX,x99dh.lat
@@ -147,6 +155,7 @@ DOMAIN-SUFFIX,xhamster01.net
 DOMAIN-SUFFIX,xhcdn.com
 DOMAIN-SUFFIX,xiangjiao01.com
 DOMAIN-SUFFIX,xiangjiaoai.ai
+DOMAIN-SUFFIX,xk4b9pa.com
 DOMAIN-SUFFIX,xnxx-cdn.com
 DOMAIN-SUFFIX,xnxx.com
 DOMAIN-SUFFIX,xvideos-cdn.com
