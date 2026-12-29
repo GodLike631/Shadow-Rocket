@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_proxy
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-27 19:54
-# DOMAIN-KEYWORD: 14
-# DOMAIN-SUFFIX: 113
+# UPDATED: 2026-12-29 22:52
+# DOMAIN-KEYWORD: 17
+# DOMAIN-SUFFIX: 124
 # IP-CIDR: 2
-# TOTAL: 149
+# TOTAL: 163
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.225.11.173/32,no-resolve
@@ -36,9 +36,12 @@ payload:
   # --- DOMAIN-KEYWORD (关键词兜底) ---
   - DOMAIN-KEYWORD,abyssplayer
   - DOMAIN-KEYWORD,allclassic
+  - DOMAIN-KEYWORD,bfedge
+  - DOMAIN-KEYWORD,bfllvip
   - DOMAIN-KEYWORD,daqbqrri
   - DOMAIN-KEYWORD,dood
   - DOMAIN-KEYWORD,fast-stream
+  - DOMAIN-KEYWORD,fengbao
   - DOMAIN-KEYWORD,freepornvideos
   - DOMAIN-KEYWORD,haijiao
   - DOMAIN-KEYWORD,jiujiu
@@ -70,6 +73,13 @@ payload:
   - DOMAIN-SUFFIX,avtik.com
   - DOMAIN-SUFFIX,awapi-kmcsgw.net
   - DOMAIN-SUFFIX,bad.news
+  - DOMAIN-SUFFIX,bfedge1eu261208.com
+  - DOMAIN-SUFFIX,bfllvip.com
+  - DOMAIN-SUFFIX,bfp261211.com
+  - DOMAIN-SUFFIX,bfzy.tv
+  - DOMAIN-SUFFIX,bfzy2.tv
+  - DOMAIN-SUFFIX,bfzyapi.com
+  - DOMAIN-SUFFIX,bfzycdn.com
   - DOMAIN-SUFFIX,blw66.com
   - DOMAIN-SUFFIX,btc620.com
   - DOMAIN-SUFFIX,bvukpu-awapi.shop
@@ -92,6 +102,10 @@ payload:
   - DOMAIN-SUFFIX,elovlklk.cn
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,ez2isk1.com
+  - DOMAIN-SUFFIX,fengbao12.com
+  - DOMAIN-SUFFIX,fengbao13.com
+  - DOMAIN-SUFFIX,fengbao14.com
+  - DOMAIN-SUFFIX,fengbao15.com
   - DOMAIN-SUFFIX,freepornvideos.xxx
   - DOMAIN-SUFFIX,go.mavrtracktor.com
   - DOMAIN-SUFFIX,growcdnssedge.com

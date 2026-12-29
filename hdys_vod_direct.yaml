@@ -1,11 +1,11 @@
 # NAME: hudieyingshi_direct
 # AUTHOR: @tvshare23
 # REPO: https://t.me/tvshare23
-# UPDATED: 2026-12-27 19:54
-# DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 367
+# UPDATED: 2026-12-29 22:52
+# DOMAIN-KEYWORD: 34
+# DOMAIN-SUFFIX: 364
 # IP-CIDR: 3
-# TOTAL: 412
+# TOTAL: 407
 payload:
   # --- IP-CIDR ---
   - IP-CIDR,23.224.215.2/32,no-resolve
@@ -21,9 +21,7 @@ payload:
   - DOMAIN,pic.hdhwqx.cn
 
   # --- DOMAIN-KEYWORD (关键词兜底) ---
-  - DOMAIN-KEYWORD,bfzy
   - DOMAIN-KEYWORD,didibo
-  - DOMAIN-KEYWORD,fengbao
   - DOMAIN-KEYWORD,ffzy
   - DOMAIN-KEYWORD,hanime
   - DOMAIN-KEYWORD,huajy
@@ -115,7 +113,6 @@ payload:
   - DOMAIN-SUFFIX,bfikuncdn.com
   - DOMAIN-SUFFIX,bfkjnwevjvnxx.com
   - DOMAIN-SUFFIX,bfvp26.com
-  - DOMAIN-SUFFIX,bfzycdn.com
   - DOMAIN-SUFFIX,biglist03.xyz
   - DOMAIN-SUFFIX,bpz7.app
   - DOMAIN-SUFFIX,bpz7.com
@@ -161,8 +158,6 @@ payload:
   - DOMAIN-SUFFIX,fb.lj260522.top
   - DOMAIN-SUFFIX,feifei-kan.com
   - DOMAIN-SUFFIX,feifeiimg.vip
-  - DOMAIN-SUFFIX,fengbao12.com
-  - DOMAIN-SUFFIX,fengbao13.com
   - DOMAIN-SUFFIX,ffeiimg.com
   - DOMAIN-SUFFIX,fffgood.com
   - DOMAIN-SUFFIX,ffzy-play.com
